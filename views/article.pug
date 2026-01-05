@@ -1,0 +1,14 @@
+extends layout
+
+block content
+  .row.justify-content-center
+    .col-md-8
+      h1.text-center= article.title
+      h5.text-center.text-muted Written by #{article.author}
+      hr
+      p= article.body
+      if user
+       .d-flex.justify-content-between.mt-4
+         a.btn.btn-primary(href='/articles/edit/' + article._id) Edit
+         form(method='POST', action='/articles/delete/' + article._id, onsubmit='return confirm("Are you sure you would like to delete this article?")')
+           input.btn.btn-danger(type='submit', value='Delete')

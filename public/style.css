@@ -1,0 +1,9 @@
+.alert.error{
+    color: #a94442;
+    background-color: #f2dede;
+    border: #ebccd1;
+}.alert.succes_msg{
+    color: #3c76d3;
+    background-color: #dff0d8;
+    border: #dce9c6;
+}
